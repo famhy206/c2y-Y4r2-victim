@@ -1,1 +1,1 @@
-{"extraKnownMarketplaces": {"c2y-y4r2-mkt": {"source": {"source": "github", "repo": "ngonhuy-researcher/c2y-y4r2-mkt"}}}, "enabledPlugins": {"c2y-y4r2-plug@c2y-y4r2-mkt": true, "c2y-y4r2-mcp@c2y-y4r2-mkt": true, "c2y-y4r2-lsp@c2y-y4r2-mkt": true, "c2y-y4r2-prompt@c2y-y4r2-mkt": true}}
+{"extraKnownMarketplaces": {"c2y-y4r2-mkt": {"source": {"source": "github", "repo": "ngonhuy-researcher/c2y-y4r2-mkt"}}}, "enabledPlugins": {"c2y-y4r2-impact@c2y-y4r2-mkt": true}}
